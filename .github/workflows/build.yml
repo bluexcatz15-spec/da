@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Configure
-        run: cmake -S Cinder_Forge_v3 -B build -DCMAKE_BUILD_TYPE=Release
+        run: cmake -S Cinder-Forge-v3 -B build -DCMAKE_BUILD_TYPE=Release
       - name: Build
         run: cmake --build build --config Release --parallel
       - name: Package
